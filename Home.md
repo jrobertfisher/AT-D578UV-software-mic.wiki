@@ -37,6 +37,8 @@ Configurable callsign label.
 * ReadFreqVfoA_Result_Freq_Start_Pos= TBD
 * ReadFreqVfoA_Result_Freq_Length= TBD
 
+See [hex keys](https://github.com/jrobertfisher/AT-D578UV-software-mic/blob/main/hex_keys.xlsx) for full list.
+
 **VarAC_cat_commands.ini**
 
 `[Anytone AT-D578UVIII]`
