@@ -37,7 +37,7 @@ Configurable callsign label.
 * ReadFreqVfoA_Result_Freq_Start_Pos= TBD
 * ReadFreqVfoA_Result_Freq_Length= TBD
 
-See [hex keys](https://github.com/jrobertfisher/AT-D578UV-software-mic/blob/main/hex_keys.xlsx) for full list.
+See [hex keys](https://github.com/jrobertfisher/AT-D578UV-software-mic/blob/main/hex_keys.xlsx) for full list of buttons to hex.
 
 **VarAC_cat_commands.ini**
 
