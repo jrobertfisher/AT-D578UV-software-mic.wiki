@@ -39,7 +39,7 @@ Configurable callsign label.
 
 If you happen to know any of these, please contact me.
 
-**See [hex keys](https://github.com/jrobertfisher/AT-D578UV-software-mic/blob/main/hex_keys.xlsx) for full list of buttons to hex.**
+See **[hex keys](https://github.com/jrobertfisher/AT-D578UV-software-mic/blob/main/hex_keys.xlsx)** for full list of buttons to hex.
 
 **VarAC_cat_commands.ini**
 
