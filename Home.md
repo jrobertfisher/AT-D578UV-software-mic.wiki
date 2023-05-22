@@ -55,4 +55,4 @@ See **[hex keys](https://github.com/jrobertfisher/AT-D578UV-software-mic/blob/ma
 * **VarAC by 4Z1AC and team** Native support with modified VarAC_cat_commands.ini. (Set Vara FM to Vox mode)
 * **Soundmodem by UZ7HO** CAT.dll with AnyTone AT-D578UV support: http://uz7.ho.ua/cat122.zip
 * **Vara FM by EA5HVK** Pending
-* **FLRig by W1HKJ** Pending
+* **FLRig by W1HKJ** Researching
